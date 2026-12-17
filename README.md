@@ -12,7 +12,7 @@ Initiation internship at the **General Directorate of Meteorology of Morocco (DG
 **Hamza Idrissi Meliani**, engineering student in Mathematics and Systems Engineering at the
 **Hassania School of Public Works (EHTP)**, under the supervision of Dr. Badreddine Alaoui, Senior Data Scientist.
 
-📄 [Full report (PDF, 65 pages)](reports/internship_report.pdf) · 🎤 [Defense slides (PDF)](reports/defense_presentation.pdf) · 📓 [Main notebook](notebooks/01_eda_and_calibration.ipynb)
+[Full report (PDF, 65 pages)](reports/internship_report.pdf) · [Defense slides (PDF)](reports/defense_presentation.pdf) · [Main notebook](notebooks/01_eda_and_calibration.ipynb)
 
 ---
 
